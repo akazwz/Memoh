@@ -103,7 +103,7 @@ models:
       reasoning_off_support: rejected
       thinking_budget_min: 128
       thinking_budget_max: 32768
-      reasoning_efforts: [low, medium, high]
+      reasoning_efforts: [minimal, low, medium, high]
 
   - model_id: gemini-2.5-flash
     name: Gemini 2.5 Flash
@@ -117,7 +117,7 @@ models:
       reasoning_off_support: accepted
       thinking_budget_min: 0
       thinking_budget_max: 24576
-      reasoning_efforts: [disable, low, medium, high]
+      reasoning_efforts: [disable, minimal, low, medium, high]
 
   - model_id: gemini-2.5-flash-image
     name: Nano Banana
@@ -138,7 +138,7 @@ models:
       reasoning_off_support: accepted
       thinking_budget_min: 512
       thinking_budget_max: 24576
-      reasoning_efforts: [low, medium, high]
+      reasoning_efforts: [minimal, low, medium, high]
 
   - model_id: gemini-2.5-flash-lite-preview-09-2025
     name: Gemini 2.5 Flash-Lite Preview Sep 2025
@@ -152,7 +152,7 @@ models:
       reasoning_off_support: accepted
       thinking_budget_min: 512
       thinking_budget_max: 24576
-      reasoning_efforts: [low, medium, high]
+      reasoning_efforts: [minimal, low, medium, high]
 
   - model_id: gemini-2.0-flash
     name: Gemini 2.0 Flash
